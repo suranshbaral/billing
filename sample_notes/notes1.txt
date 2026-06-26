@@ -1,0 +1,180 @@
+Test note
+MDS Daffy Pad (PUMPS)
+
+Mike Shaw : Coman 
+(303) 929-7621
+
+Castor Pad (fuel cube): 
+(40.5823307, -103.9735921)
+**34 miles / 45 minutes from the shop. Continue .25 east into location 
+
+MDS Daffy Pad: 
+(40.6249951, -103.9918235)
+** 39miles / 49 minutes from shop
+
+Assets:  
+            -Castor Pad-
+-Fuel Cube 500 #8966 (delivered full) - 
+- 1 containment
+
+          -Daffy Pad-
+- FC 500 #5520 - delivered full
+- ELTm- 331,409,329,350
+- ELTQ- 335, 002
+    - SLT’s - 014,016,015
+- 
+- ELTM # 7061
+- ELTM # 0396
+- ELTM # 0425
+- ELTM # 401
+- SLT # 002
+- (3) containment 
+- Mdg75 # 3004620735 (DEF unit) 
+- MDG75 # 3011396092 (def unit)
+- 16 sets wall lights 
+- (12) turtles
+- (1) 15ft 50amp 
+- (3) 20 ft 50 amp
+- (2) 50ft 50amp
+- (18) 100ft 50amp
+- Wall Light # 39
+- Wall light # 10
+
+
+———————————————
+6/14/26 DK on location at 6:00 to rig up wall lights   Did all the proper inspections to get started. We ended up running 16 sets of wall lights.  NC and CD ran the cords and turtles. And tested power once I was done. CD got an inventory of all of our equipment and we left 2 wall light racks on location. The elts will need to be rigged up at a later time off location at 11:00. 2 hours drive time. 5 hours labor. 1 hour load time 
+
+
+6/14/26 CD onsite at 6:00. Inspected telehandler-added in KPA. Ran ground installing wall lights. 16 sets of wall lights, 6 turtles, power cables. Set Gen MDG75 # 3011396092 on containment
+Old hrs 2181, current hrs at delivery 2198
+Total 17 
+Left (11)-100’, (1)-15’, (1)-50’ and (2) 20’ power cables for outer grid ELTs on tongues for next crew. Left containment next to fuel cube by CM shack.
+Offsite 11:00
+DT 2 hr. Labor 6 (adding load time) 
+
+
+6/14/26-NC on location @ 6:00 to rig up wall lights. Did all inspections. Rigged up 16 sets of wall lights and ran 11 50amp cords and 6 turtles. Powered up and tested all the lights. CD got an inventory of all of our equipment and we left 2 wall light racks on location. The elts will need to be rigged up at a later time off location at 11:00. 2 hours drive time. 5 hours labor. 1 hour load time 
+
+
+
+
+
+
+6/13/26 DK on location at 4:55 with Mdg75 # 3004620735 this is a def unit will let fuel guys know. Staged by the sand pad.  Current hours are 17446 and fuel was full. Off location at 5:05. 2 hours drive time 10 minutes labor. 
+
+
+
+6/13/26-NC on location @ 8:50 with trailer loaded with ELTM # 7061,  ELTM # 0396, ELTM # 0425, ELTM # 401 and SLT # 002. I waited till 11:35 for a telle to unload trailer but couldn’t get one. Will unload tomorrow morning when we come out to do wall lights. Off location @ 11:35 2hr DT 2hr 25min labor 
+
+6/12/26- SS on location at 2:30pm with FC 500# 5520 (delivered full)
+ELTm’s - 331,409,329,350
+ELTQ’s- 335,002
+SLT’s- 014,015,016
+Off location at 3:30pm
+DT 2hrs- labor 2hrs for loading at yard and unloading on location. 
+
+
+
+6/8/26 AP and JG on location at 4 PM with 30 foot bumper pool trailer and skid steer and fuel cube 500 #8966 delivered full at $4.40 a gallon red diesel got everything offloaded dropped the fuel cube next to the generator on a containment. No one on location spent 30 minutes at the shop loading up and doing pre-trip off location at 4:30 PM, one hour labor 2 Hours Dr. time.
+
+
+6/7/26 JG on location @ 8:00 am with the winch trailer loaded with wall lights and GPS turtles,cords. To install wall package. The walls are not fully installed. We will not be installing today see photo below I will be dropping off the equipment. I made a call to HC to see how he would like me to proceed with this. He wants me to bring back the equipment to the shop. I did a quick layout of the lighting. We will need 18 sets of wall lights. DT 2H labor 45 min off location8:45am
+￼5/29/26 MM put in 811 locate refresh noncompliance ticket. Please check Exactix before deploying ground rods. Ticket # A614903552
+
+4/17/26 MM put in refresh locate ticket w/ scheduled meet on 4/21/26 @ 9am ticket # A610700445
+
+3/11/26 MM put in 811 ticket in scheduled w/meet on 3/13/26 @ 10am. Ticket # A607001280
+
+** 1200 x 1200’ locate requested (complete pad), do not install a grounding rod that is within 2’ of a locate marker (**For DCP we are not allowed to deploy a grounding rod within 15’ of their locates**).  Locates are only good for 30 
+days or as long as the locates are visible.  
+If a CoMan asks you to ground 
+something outside the 75”’ x 75”’ area, or within 2’ of a locate marker (or within 15’ of a DCP locate marker), or on another pad STOP and call a supervisor.
+——————————————————
+
+Assets:
+- MP25 # 1238E10829 (RPS guard shack)
+- PP25 # 1238E10125 (striker Gen)
+- G50 # 20216453 (northwest wall light Gen)
+- Mq70  # 7306760 (south east wall light gen) 
+- 33 sets of wall lights 
+- 14) gps turtles
+- (5) normal turtles 
+- (2) y-turtle 
+- (2) buckets
+- (32 50a cords 
+- Wall light rack #21
+- wall light # 39
+- Wall light rack #12
+- wall light # 40 
+- wall light #3 
+- wall light #16
+- (27) 100’
+- (1)-50’
+- (2)-25’
+- (2)containment
+- (1) wheel chock
+
+Inner grid:
+
+- 40’ Hiwall # 36621 NO GPS
+- 40’ LoWall # SB1217
+- WELTM # 309
+- W-ELTM # 0872 
+- wmlt6 # 3001012251
+- (4) 100’ cords
+- (3) buckets
+- (2) turtles
+- WELTM # 7638
+- WELTM # 7837
+
+
+
+________________________________
+————————————————————
+6/10/26 MD on site 4:00 pm with Mq70  # 7306760 to swap out with wall gen on south side turn on unit to let run for a bit then swap out fuel filters on gen 
+Starting hours are 24463 MB helped rig down and rig up units he hooked up to unit pulled out and back in new unit spotted me backing in connect cords back to unit tested conditions before sending power everything look good sent power back to wall lights no issues did find 2 sets of lights not turning on walked the grid found that they were unplugged reset the breaker on turtle connect both sets back in and no problems did not trip or anything lights are set for night shift off site 4:30 pm drive time 2 hours labor 30 minutes 
+
+06/10/26-MB on-site @3:55 p.m. to pick up cords and turtles and help swap out south wall light Gen for having a bearing going out. talked to Omar the Coman about swapping out Gen. hooked up to G50 # 24459927 ( southeast wall light gen),rigged down cords and pulled out of way has 18713 hrs on it. Gauge says fuel is full. Will double check at shop,added 20 gals of fuel with shop fuel cube. Gens full. Off location @4:30 p.m D/T 2 hrs. Labor and load/unload t ime 4mins. 
+
+6/9/26 DK on location at 12:30 to help DF with one wall light flickering. swapped out turtles and cords and gps heads light is still flickering with good power did the proper inspection for using the man basket and went up and changed out the light with a different one and the blinking stopped it was the light itself put the bad light back on the light rack and taped it off so it can be replaced. Off location at 2:15. 2 hours drive time. 1 hour 45 minutes labor. 
+
+6/9/26 DF on location at 11:50 spoke with Coman and they have a flickering wall light upon inspection swapped out turtles and cords and gps heads light is still flickering with good power went up and changed out the light with a different one and the blinking stopped it was the light itself put the bad lifht back on the light rack and taped it off so it can be replaced. Off location at 2:
+
+6/6/26 JG on location @ 2:50pm with the winch trailer dropping off wall light # 39. I set the rack with the other racks on location 
+DT 2H labor 20min off location @ 3:10 pm
+
+
+
+6/6/26 MF on location 10:10  to replace wall light tried to adjust voltage on generator light still kept flickering completed JSA and Chevron Start- work spotted MF got light replaced tested all lights again all of them are working properly now off location at 11:10am DT 2hrs labor 1hrs
+
+
+6/6/26 EV on location at 10:10am to replace bad wall light Got with MF tried to adjust voltage on generator light still kept flickering completed JSA and Chevron Start- work spotted MF got light replaced tested all lights again all of them are working properly now off location at 11:10am DT 2hrs labor 1hrs
+
+6/5/26 DF on location at 9:50 spoke with Coman and they have one wall light on the west side of location to the left of the porta potty that has the left light blinking checked out turtle and everything is running properly went to the gen and it was running 238 120 pumped it right up to 240 120 and went and tested the light again and the two bulbs in the left light are still blinking changed outlets and still blinking walked the run and all the cords are up off the ground and good power no indication of a power problem the rest of the wall lights on location are good to go spoke with Coman and he would like for it to be switched out tomorrow for a light that doesn’t blink off location at 10:15 :25 labor 1:00 DT 
+
+6/5/26 MD on site 3:30 pm with MQ25 #7151173 to set up for inner grid and rig up lights as well for night shift starting hours are gen are 6224 fuel level full set 1 turtle and ran one cord set gen on containment set wheel chalks as well change of plans got with coman and he said to run a grid from a different gen so this gen i will be taking back to shop then stage the last light at the end of the wells on the north side once they rig up coil they will run the cord along with hard line so it doesn’t get ran over left 5 100’ cords and 1 turtle used 1 100’ cord and 1 turtle set 3 WELT for flowback / middle last light will be to light up coil/ wells checked in with coman everything is good and happy off site 5:00 pm drive time 2 hours Labor 1 hour 30 minute 
+
+
+
+
+
+06/05/26- HC on location @1:58pm with PP25 # 1238E10125 unit is full of fuel got with coman where he wanted it set set unit and grounded unit. It is being used for striker. Labor 30 mins DT 2 hrs off location @2:26pm
+6/5/26 JG on location @ 2:00 pm with W-ELTM # 0872 
+WELTM # 309 and chords turtles and bucket. I said the WELT‘s. I am just dropping off equipment. I will be going to a different location.DT 2H labor 20min off location 2:20pm
+
+
+6/5/26 MF on location 1:00pm with wmlt6 # 3001012251 checked in with coman to see where they wanted equipment placed set asset rigged up and tested power off location 1:40 2hr drive time 1hr labor/loading MF back on location 3:50 with 3 50a cords 2 turtles WELTM # 7638
+WELTM # 7837 checked in ran grid with MD powered everything up afterwards coman got with us and said they didn’t want the MQ25 #7151173 to and to run our grids off RPS equipment redo grid one WELTM would of been in the way from how they want it set for now so coman had us stage it off to side and just leave extra cords and turtles they would run it hooked up to MQ25 #7151173  loaded containment taking equipment back to shop full of fuel off location 5:02 2hr drive time 1.5hr labor/loading 
+
+6/5/26 EV on location at 11:40am with hotsy trailer G50 # 20216453 added new oil swapped out filters new hours are 14499 old hours are 14166 hours in service were 333 sprayed radiator and engine with degreaser washed out engine and radiator sent power back to 
+G50 # 24459927 added new oil swapped out filters new hours are 18747 old hours are 18413 hours in service 334 sprayed radiator and engine with degreaser washed out radiator and engine sent power back to all wall lights all of them turned on off location at 1:10pm DT 2hrs labor 1hr 30min
+
+6/5/26 MD and EV on site 11:40 am with service trailer and hotsy to service and wash both wall gens 
+- G50 # 20216453 added new oil swapped out filters new hours are 14499 old hours are 14166 hours in service were 333 also EV washed out motor and radiator used degreaser to break down dust and oil 
+- G50 # 24459927 added new oil swapped out filters new hours are 18747 old hours are 18413 hours in service 334 also EV washed motor and radiator used degreaser to break down oil and dust off site 1:10 pm drive time 2 hours labor 1 hour 30 minutes 
+
+06/05/26 - SC on location @8:40am to start grounding equipment.  Picked up from shop and delivered MP25 # 1238E10829 (full), set unit up for RPS sign in shack. Deployed (1) containment, (1) 25’  50 amp twist lock cord. Checked conditions on unit, disconnected power supply from wall lights, plugged in direct to unit and sent power back to shack.
+Got with CoMan and RPS on what all they need for gens and lighting package.
+Reached out to HC to get that started.
+Started daisy chain equipment, need to leave location and will be back. Off location @10:13a. Back on location @10:36. Finish daisy chain all RPS equipment,  tanks, generators, fuel cell, and select solar trailer. Stryker unit and gen is not on pad yet have hector ground from the tanks when it gets set. Deployed (6) 10’ 5/8 grounding rods, (6) acorns, and safety caps, (12) lugs, 285’ of cable.
+Checked out with Coman and safety and did Ohms report. All is good. Off location @1:20pm. 2h DT, 4h labor and loading. i got two notes for u right if i have to convert this to billable hours can i do it i mean i can do it but should i make an webapp or how should i do it

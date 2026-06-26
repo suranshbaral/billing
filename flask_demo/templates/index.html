@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Innovative Solutions — Billing Pipeline</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background: #f4f5f7;
+            color: #1a1a2e;
+        }
+
+        header {
+            background: #00008B;
+            color: white;
+            padding: 18px 32px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        header h1 { font-size: 18px; font-weight: 600; }
+        header span { font-size: 13px; opacity: 0.7; }
+
+        .container {
+            max-width: 1100px;
+            margin: 32px auto;
+            padding: 0 24px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 24px;
+            margin-bottom: 24px;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+        }
+
+        .card h2 {
+            font-size: 15px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            color: #00008B;
+        }
+
+        .form-row {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        input[type="text"] {
+            flex: 1;
+            padding: 10px 14px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        textarea {
+            width: 100%;
+            height: 220px;
+            padding: 12px 14px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 13px;
+            font-family: monospace;
+            resize: vertical;
+        }
+
+        button {
+            background: #00008B;
+            color: white;
+            border: none;
+            padding: 11px 28px;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: 12px;
+        }
+
+        button:hover { background: #0000b3; }
+        button:disabled { background: #999; cursor: not-allowed; }
+
+        .summary-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        .stat {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+        }
+
+        .stat .number {
+            font-size: 32px;
+            font-weight: 700;
+            color: #00008B;
+        }
+
+        .stat .label {
+            font-size: 12px;
+            color: #666;
+            margin-top: 4px;
+        }
+
+        .download-btn {
+            background: #28a745;
+            display: inline-block;
+            margin-bottom: 24px;
+        }
+
+        .download-btn:hover { background: #218838; }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 12px;
+        }
+
+        thead tr {
+            background: #00008B;
+            color: white;
+        }
+
+        th, td {
+            padding: 8px 12px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+
+        tr:nth-child(even) { background: #f9f9f9; }
+
+        .badge {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 12px;
+            font-size: 11px;
+            font-weight: 600;
+        }
+
+        .badge-review { background: #fff3cd; color: #856404; }
+        .badge-ok { background: #d4edda; color: #155724; }
+        .badge-high { background: #d4edda; color: #155724; }
+        .badge-medium { background: #fff3cd; color: #856404; }
+        .badge-low { background: #f8d7da; color: #721c24; }
+
+        .spinner {
+            display: none;
+            margin-left: 12px;
+            font-size: 13px;
+            color: #666;
+        }
+
+        .error-msg {
+            background: #f8d7da;
+            color: #721c24;
+            padding: 12px 16px;
+            border-radius: 6px;
+            margin-top: 12px;
+            display: none;
+        }
+
+        #results { display: none; }
+
+        .tabs {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 16px;
+        }
+
+        .tab {
+            padding: 8px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: 600;
+            background: #eee;
+            color: #444;
+            border: none;
+        }
+
+        .tab.active {
+            background: #00008B;
+            color: white;
+        }
+
+        .tab-content { display: none; }
+        .tab-content.active { display: block; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div>
+        <h1>Innovative Solutions — Billing Pipeline</h1>
+        <span>Paste a field note, extract work logs and asset events, generate invoice</span>
+    </div>
+</header>
+
+<div class="container">
+
+    <!-- Input Card -->
+    <div class="card">
+        <h2>Field Note Input</h2>
+        <div class="form-row">
+            <input type="text" id="site_name" placeholder="Site name (optional — auto-detected if blank)">
+        </div>
+        <textarea id="note_text" placeholder="Paste raw field note here..."></textarea>
+        <br>
+        <button id="process_btn" onclick="processNote()">Process Note</button>
+        <span class="spinner" id="spinner">⏳ Extracting...</span>
+        <div class="error-msg" id="error_msg"></div>
+    </div>
+
+    <!-- Results -->
+    <div id="results">
+
+        <!-- Summary -->
+        <div class="summary-grid">
+            <div class="stat">
+                <div class="number" id="stat_work_logs">0</div>
+                <div class="label">Work Logs</div>
+            </div>
+            <div class="stat">
+                <div class="number" id="stat_asset_events">0</div>
+                <div class="label">Asset Events</div>
+            </div>
+            <div class="stat">
+                <div class="number" id="stat_needs_review">0</div>
+                <div class="label">Needs Review</div>
+            </div>
+        </div>
+
+        <!-- Download -->
+        <button class="download-btn" id="download_btn" onclick="downloadInvoice()">
+            ⬇ Download Invoice PDF
+        </button>
+
+        <!-- Tabs -->
+        <div class="card">
+            <div class="tabs">
+                <button class="tab active" onclick="switchTab('work_logs')">Work Logs</button>
+                <button class="tab" onclick="switchTab('asset_events')">Asset Events</button>
+            </div>
+
+            <!-- Work Logs Tab -->
+            <div class="tab-content active" id="tab_work_logs">
+                <table id="work_logs_table">
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Tech</th>
+                            <th>Site</th>
+                            <th>Arrival</th>
+                            <th>Off Site</th>
+                            <th>Labor Hrs</th>
+                            <th>Drive Hrs</th>
+                            <th>Action</th>
+                            <th>Confidence</th>
+                            <th>Review</th>
+                        </tr>
+                    </thead>
+                    <tbody id="work_logs_body"></tbody>
+                </table>
+            </div>
+
+            <!-- Asset Events Tab -->
+            <div class="tab-content" id="tab_asset_events">
+                <table id="asset_events_table">
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Asset</th>
+                            <th>Serial</th>
+                            <th>Action</th>
+                            <th>Start</th>
+                            <th>Stop</th>
+                            <th>Rate</th>
+                            <th>Days</th>
+                            <th>Total</th>
+                            <th>Review</th>
+                        </tr>
+                    </thead>
+                    <tbody id="asset_events_body"></tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script>
+    let currentPdfFilename = null;
+
+    function switchTab(name) {
+        document.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
+        document.querySelectorAll(".tab-content").forEach(t => t.classList.remove("active"));
+        document.getElementById(`tab_${name}`).classList.add("active");
+        event.target.classList.add("active");
+    }
+
+    async function processNote() {
+        const note_text = document.getElementById("note_text").value.trim();
+        const site_name = document.getElementById("site_name").value.trim();
+
+        if (!note_text) {
+            showError("Please paste a field note first.");
+            return;
+        }
+
+        const btn = document.getElementById("process_btn");
+        const spinner = document.getElementById("spinner");
+        btn.disabled = true;
+        spinner.style.display = "inline";
+        document.getElementById("error_msg").style.display = "none";
+        document.getElementById("results").style.display = "none";
+
+        try {
+            const response = await fetch("/process", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ note_text, site_name })
+            });
+
+            const data = await response.json();
+
+            if (data.error) {
+                showError(data.error);
+                return;
+            }
+
+            currentPdfFilename = data.pdf_filename;
+
+            // Summary
+            document.getElementById("stat_work_logs").textContent = data.summary.work_logs;
+            document.getElementById("stat_asset_events").textContent = data.summary.asset_events;
+            document.getElementById("stat_needs_review").textContent = data.summary.needs_review;
+
+            // Work logs table
+            const wlBody = document.getElementById("work_logs_body");
+            wlBody.innerHTML = "";
+            data.work_logs.forEach(row => {
+                const tr = document.createElement("tr");
+                tr.innerHTML = `
+                    <td>${row.date || "—"}</td>
+                    <td>${row.tech_initials || "—"}</td>
+                    <td>${row.site_name || "—"}</td>
+                    <td>${row.arrival_time || "—"}</td>
+                    <td>${row.offsite_time || "—"}</td>
+                    <td>${row.labor_hours ?? "—"}</td>
+                    <td>${row.drive_time_hours ?? "—"}</td>
+                    <td>${row.action_type || "—"}</td>
+                    <td><span class="badge badge-${row.confidence}">${row.confidence || "—"}</span></td>
+                    <td>${row.needs_review
+                        ? `<span class="badge badge-review" title="${row.review_reason}">⚠ Review</span>`
+                        : `<span class="badge badge-ok">✓ OK</span>`
+                    }</td>
+                `;
+                wlBody.appendChild(tr);
+            });
+
+            // Asset events table
+            const aeBody = document.getElementById("asset_events_body");
+            aeBody.innerHTML = "";
+            data.asset_events.forEach(row => {
+                const tr = document.createElement("tr");
+                tr.innerHTML = `
+                    <td>${row.date || "—"}</td>
+                    <td>${row.asset_type || "—"}</td>
+                    <td>${row.asset_serial || "—"}</td>
+                    <td>${row.action || "—"}</td>
+                    <td>${row.start_date || "—"}</td>
+                    <td>${row.stop_date || "Active"}</td>
+                    <td>${row.rate ? "$" + row.rate : "—"}</td>
+                    <td>${row.billable_days || "Active"}</td>
+                    <td>${row.billable_amount ? "$" + parseFloat(row.billable_amount).toFixed(2) : "—"}</td>
+                    <td>${row.needs_review
+                        ? `<span class="badge badge-review" title="${row.review_reason}">⚠ Review</span>`
+                        : `<span class="badge badge-ok">✓ OK</span>`
+                    }</td>
+                `;
+                aeBody.appendChild(tr);
+            });
+
+            document.getElementById("results").style.display = "block";
+
+        } catch (err) {
+            showError("Something went wrong. Check the server logs.");
+        } finally {
+            btn.disabled = false;
+            spinner.style.display = "none";
+        }
+    }
+
+    function downloadInvoice() {
+        if (currentPdfFilename) {
+            window.location.href = `/download/${currentPdfFilename}`;
+        }
+    }
+
+    function showError(msg) {
+        const el = document.getElementById("error_msg");
+        el.textContent = msg;
+        el.style.display = "block";
+    }
+</script>
+
+</body>
+</html>
